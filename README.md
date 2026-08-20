@@ -7,7 +7,7 @@ This project presents an interactive Power BI dashboard for analyzing mobile pho
 
 ## Dashboard Preview
 
-![Mobile Sales Dashboard](images/mobile-sales-dashboard.png)
+Dasboard-Preview.png
 
 ## Key Insights
 
